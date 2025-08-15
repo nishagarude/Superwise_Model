@@ -1,0 +1,25 @@
+reading the data
+preprocessing the data
+x and y train
+train test split
+apply algoritham
+test performance(y_test, y_pred)
+model tuning
+retesting
+deployement
+
+
+
+project 
+
+stremlit application
+
+page - 1: upload the data either csv or sql
+
+page - 2: preprocess the data and save refined data
+
+page - 3: choose the refind data and the select the y column ML choose the best model and save the model.pkl file
+
+page - 4: Dynemic creation of streamlit application for that model.pkl
+
+No code ML Builder  Platform
